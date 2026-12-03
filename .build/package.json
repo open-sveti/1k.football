@@ -9,7 +9,8 @@
     "cli": "BA_OPTIONS='--input ../ --config node_modules/@sveti/one-config/buildawesome.config.js' npm -C .cli/ run",
     "start": "npm run cli -- start",
     "stage": "npm run cli -- stage",
-    "build": "npm run cli -- build"
+    "build": "npm run cli -- build",
+    "data": "jq -r '.[]' ../_data/sources.json | while read u; do t=${u#*title=}; curl -sfA 1k.football -o \"../_raw/$(printf '%b' \"$(echo ${t%%&*} | sed 's/%/\\\\x/g')\").wiki\" \"$u\"; done"
   },
   "dependencies": {
     "@awesome.me/buildawesome": "^4.0.0-alpha.12",
