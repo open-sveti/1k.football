@@ -95,7 +95,7 @@
         🌐: 3
     - year: "'26/27"
       metrics:
-        goals: 15
+        goals: 16
       notes: "~30% completed"
 - name: Lionel
   surname: Messi
@@ -249,7 +249,7 @@
         🌐: 10
     - year: "'26/27"
       metrics:
-        goals: 24
+        goals: 26
       notes: "~30% completed"
     - year: "'27/28"
       metrics: {}
@@ -298,7 +298,7 @@
         🌐: 7
     - year: "'26/27"
       metrics:
-        goals: 25
+        goals: 27
       notes: "~30% completed"
     - year: "'27/28"
       metrics: {}
